@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>IIUC University</title>
+<style>
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+body {
+font-family: Arial, sans-serif;
+font-size: 14px;
+color: #333;
+}
+nav {
+background-color: #2c2c2c;
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 0 20px;
+height: 45px;
+}
+nav .logo {
+color: #ffffff;
+font-size: 17px;
+font-weight: bold;
+text-decoration: none;
+}
+nav ul {
+list-style: none;
+display: flex;
+gap: 18px;
+}
+nav ul li a {
+color: #cccccc;
+text-decoration: none;
+font-size: 13px;
+}
+nav ul li a:hover {
+color: #ffffff;
+}
+.hero {
+background-color: #3a9fd6;
+text-align: center;
+padding: 55px 20px;
+}
+.hero h1 {
+color: #ffffff;
+font-size: 22px;
+font-weight: bold;
+margin-bottom: 10px;
+}
+.hero p {
+color: #e8f4fc;
+font-size: 13px;
+margin-bottom: 20px;
+}
+.btn-orange {
+background-color: #e8a030;
+color: #ffffff;
+border: none;
+padding: 8px 20px;
+font-size: 13px;
+cursor: pointer;
+border-radius: 3px;
+}
+.btn-orange:hover {
+background-color: #d4902a;
+}
+.about {
+background-color: #ffffff;
+padding: 28px 20px;
+}
+.about h2 {
+font-size: 17px;
+color: #333333;
+margin-bottom: 10px;
+}
+.about p {
+font-size: 13px;
+color: #555555;
+margin-bottom: 14px;
+line-height: 1.6;
+max-width: 700px;
+}
+.btn-blue {
+background-color: #5b9bd5;
+color: #ffffff;
+border: none;
+padding: 7px 16px;
+font-size: 12px;
+cursor: pointer;
+border-radius: 3px;
+}
+.btn-blue:hover {
+background-color: #4a8ac4;
+}
+.departments {
+background-color: #f0f0f0;
+padding: 28px 20px;
+}
+.departments h2 {
+font-size: 17px;
+color: #333333;
+margin-bottom: 12px;
+}
+.departments ul {
+list-style: disc;
+padding-left: 20px;
+margin-bottom: 16px;
+}
+.departments ul li {
+font-size: 13px;
+color: #555555;
+margin-bottom: 4px;
+}
+.btn-green {
+background-color: #4cae4c;
+color: #ffffff;
+border: none;
+padding: 7px 16px;
+font-size: 12px;
+cursor: pointer;
+border-radius: 3px;
+}
+.btn-green:hover {
+background-color: #3d9d3d;
+}
+.contact {
+background-color: #ffffff;
+padding: 28px 20px;
+}
+.contact h2 {
+font-size: 17px;
+color: #333333;
+margin-bottom: 12px;
+}
+.contact p {
+font-size: 13px;
+color: #555555;
+margin-bottom: 5px;
+line-height: 1.7;
+}
+.btn-teal {
+background-color: #4cae4c;
+color: #ffffff;
+border: none;
+padding: 7px 16px;
+font-size: 12px;
+cursor: pointer;
+border-radius: 3px;
+margin-top: 10px;
+}
+.btn-teal:hover {
+background-color: #3d9d3d;
+}
+footer {
+background-color: #2c2c2c;
+color: #cccccc;
+text-align: center;
+padding: 14px 20px;
+font-size: 12px;
+}
+</style>
+</head>
+<body>
+
+<nav>
+<a href="#" class="logo">IIUC University</a>
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#">About</a></li>
+<li><a href="#">Departments</a></li>
+<li><a href="#">Admissions</a></li>
+<li><a href="#">Contact</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<h1>Welcome to International Islamic University Chittagong</h1>
+<p>Excellence in Education, Research, and Community Service</p>
+<button class="btn-orange">Apply Now</button>
+</section>
+
+<section class="about">
+<h2>About IIUC</h2>
+<p>International Islamic University Chittagong (IIUC) is a premier institution in Bangladesh, offering high-quality education in engineering, business, humanities, and Islamic studies.</p>
+<button class="btn-blue">Learn more</button>
+</section>
+
+<section class="departments">
+<h2>Departments</h2>
+<ul>
+<li>Computer Science &amp; Engineering</li>
+<li>Business Administration</li>
+<li>Law</li>
+<li>English &amp; Humanities</li>
+<li>Islamic Studies</li>
+</ul>
+<button class="btn-green">View All Departments</button>
+</section>
+
+<section class="contact">
+<h2>Contact Us</h2>
+<p>Address: IIUC Campus, Kumira, Chittagong, Bangladesh</p>
+<p>Phone: +880-31-xxxxxxx</p>
+<p>Email: info@iiuc.ac.bd</p>
+<button class="btn-teal">Send Email</button>
+</section>
+
+<footer>
+<p>(c) 2025 International Islamic University Chittagong</p>
+</footer>
+
+</body>
+</html>
